@@ -1,4 +1,8 @@
-
+---
+© 2026 Juan C. Hernandez - All Rights Reserved
+CVSA-2003 ML Portfolio by hernandez-jc
+Commercial use prohibited without permission
+---
 ![Original CVSA Dashboard](https://raw.githubusercontent.com/hernandez-jc/CVSA-2003-Analysis-by-Hernandez-Juan/main/CVSA_2003_Portfolio_Dashboard.png)
 
 ORIGINAL 1000-ROW DATASET FINDINGS (v1.0 - March 12, 2026)
