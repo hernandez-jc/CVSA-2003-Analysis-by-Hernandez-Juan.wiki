@@ -1,3 +1,10 @@
+---
+© 2026 Juan C. Hernandez - All Rights Reserved
+CVSA-2003 ML Portfolio by hernandez-jc
+Commercial use prohibited without permission
+---
+
+
 Welcome to the CVSA-2003-Analysis-by-Hernandez-Juan wiki!
 WHO I'M READY TO BUILD FOR
 * AI Training Teams - Production datasets at scale
