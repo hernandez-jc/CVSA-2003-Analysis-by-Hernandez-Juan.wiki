@@ -1,3 +1,8 @@
+---
+© 2026 Juan C. Hernandez - All Rights Reserved
+CVSA-2003 ML Portfolio by hernandez-jc
+Commercial use prohibited without permission
+---
 
 1500-Row Dataset Key Findings (Production ML Ready)
 ![Duper's Delight Dashboard](https://raw.githubusercontent.com/hernandez-jc/CVSA-2003-Analysis-by-Hernandez-Juan/main/cvsa_2003_1500rows_dupers_delight.png)
