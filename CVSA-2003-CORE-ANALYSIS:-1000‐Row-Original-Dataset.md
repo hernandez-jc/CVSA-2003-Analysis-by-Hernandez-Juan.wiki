@@ -42,6 +42,7 @@ Generated: March 12, 2026 11:35AM
 File: generate_cvsa_data.py (v1.0)
 
 Next: [Duper's Delight v2.0](/CVSA-2003---DUPER'S-DELIGHT:-DATA-ANALYSIS-&-ML-RECOMMENDATIONS/)
+[Next](https://github.com/hernandez-jc/CVSA-2003-Analysis-by-Hernandez-Juan/wiki/CVSA-2003---DUPER'S-DELIGHT:-DATA-ANALYSIS-&-ML-RECOMMENDATIONS)
 
 
 
