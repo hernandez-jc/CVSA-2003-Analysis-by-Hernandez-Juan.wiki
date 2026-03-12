@@ -41,5 +41,6 @@ Python 3.13 | Pandas 2.3 | Seaborn | Matplotlib
 Generated: March 12, 2026 11:35AM
 File: generate_cvsa_data.py (v1.0)
 
-Next: [Duper's Delight Analysis](/wiki/CVSA-2003---DUPER'S-DELIGHT:-DATA-ANALYSIS-&-ML-RECOMMENDATIONS)
+Next: [Duper's Delight v2.0](/wiki/CVSA-2003---DUPER'S-DELIGHT:-DATA-ANALYSIS-&-ML-RECOMMENDATIONS)
+
 
