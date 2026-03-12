@@ -1,5 +1,5 @@
 # CVSA-2003 ML Portfolio
-**by Juan Carlos Hernandez**
+**by Juan C. Hernandez**
 
 ---
 
@@ -15,7 +15,7 @@
 
 **😈 [Duper's v2](/wiki/CVSA-2003---DUPER'S-DELIGHT:-DATA-ANALYSIS-&-ML-RECOMMENDATIONS)**
 
-**🚀 [Hiring Pitch](/wiki/Hiring-Pitch)**
+**🚀 [Hiring Pitch](/wiki/Hiring‐Pitch)**
 
 **🗺️ [Roadmap](/wiki/Roadmap)**
 
