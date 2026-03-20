@@ -9,9 +9,6 @@ Reproducible Python pipelines
 **Wiki Navigation**  
 - [Home](Home) – Overview & modern AI relevance  
 - [Dataset Sample & Overview](Dataset-Sample-Overview) – CSV structure + stats  
-- [Engineering Process](Multimodal-Deception-Cluster-Dataset-Engineering-Process) – Step-by-step creation (2003–2008)  
-- [Original Findings v1.0](Original-Findings-v1.0-Core-CVSA-Validation) – 1000-row core CVSA observations  
-- [1500-Row Findings v2.0](1500-Row-Dataset-Findings-v2.0-Production-ML-Insights) – Enhanced fusion + ML insights  
 - [End-to-End ML Pipeline](End-to-End-ML-Pipeline) – From science to code + versions  
 
 **Key Takeaways**  
